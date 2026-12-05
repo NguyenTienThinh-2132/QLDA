@@ -1,0 +1,13 @@
+# Changelog
+
+PM cập nhật theo bản phát hành khi gắn tag.
+
+## [Unreleased]
+
+- Cập nhật TV3 Đỗ Đặng Lâm Vương thành Tech Lead kiêm Frontend/UI/UX; đồng bộ trách nhiệm điều phối kỹ thuật, review và tích hợp FE/BE trong tài liệu.
+
+- Khởi tạo cấu trúc dự án (project skeleton).
+- Đồng bộ sang Mộc An Spa theo Word/Excel: phạm vi, thành viên, Sprint, mốc, ngân sách.
+- Thay module kế hoạch cưới bằng danh mục Spa, khung giờ, lịch hẹn, đơn, thanh toán mô phỏng, số buổi, nhắc lịch, báo cáo, FAQ.
+- Cấu hình mẫu MySQL, LLM chưa chọn nhà cung cấp, Email/SMS thử nghiệm; cập nhật ba vai trò, tiêu chí chatbot.
+- Ghi rõ khác biệt hệ mã WBS Word/Excel, dùng mã Excel trong repo; giữ nguyên hai tài liệu nguồn.
